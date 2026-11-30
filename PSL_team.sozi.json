@@ -1,0 +1,2658 @@
+{
+  "aspectWidth": 16,
+  "aspectHeight": 9,
+  "enableKeyboardZoom": true,
+  "enableKeyboardRotation": true,
+  "enableKeyboardNavigation": true,
+  "enableMouseTranslation": true,
+  "enableMouseZoom": true,
+  "enableMouseRotation": true,
+  "enableMouseNavigation": true,
+  "updateURLOnFrameChange": true,
+  "exportType": "pdf",
+  "exportToPDFPageSize": "A4",
+  "exportToPDFPageOrientation": "landscape",
+  "exportToPDFInclude": "",
+  "exportToPDFExclude": "",
+  "exportToPPTXSlideSize": "screen4x3",
+  "exportToPPTXInclude": "",
+  "exportToPPTXExclude": "",
+  "exportToVideoFormat": "webm",
+  "exportToVideoWidth": 1280,
+  "exportToVideoHeight": 720,
+  "exportToVideoFrameRate": 50,
+  "exportToVideoBitRate": 2000000,
+  "frames": [
+    {
+      "frameId": "frame4783",
+      "title": "DCSC/PSL : p1",
+      "titleLevel": 0,
+      "notes": "",
+      "timeoutMs": 0,
+      "timeoutEnable": false,
+      "transitionDurationMs": 1000,
+      "showInFrameList": true,
+      "showFrameNumber": true,
+      "layerProperties": {
+        "layer2": {
+          "link": false,
+          "referenceElementId": "path21088",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer5": {
+          "link": false,
+          "referenceElementId": "rect52821-4-2",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer3": {
+          "link": false,
+          "referenceElementId": "rect52614",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer7": {
+          "link": false,
+          "referenceElementId": "path5608-3-9",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer4": {
+          "link": false,
+          "referenceElementId": "rect39876",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "g46646": {
+          "link": false,
+          "referenceElementId": "path3583-3",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer1": {
+          "link": false,
+          "referenceElementId": "path4942",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer6": {
+          "link": false,
+          "referenceElementId": "",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "__sozi_auto__": {
+          "link": false,
+          "referenceElementId": "",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        }
+      },
+      "cameraStates": {
+        "layer2": {
+          "cx": 293.3446544408798,
+          "cy": 176.36900806427002,
+          "width": 586.6892700195312,
+          "height": 352.7378845214844,
+          "opacity": 1,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer5": {
+          "cx": 293.3446544408798,
+          "cy": 176.36900806427002,
+          "width": 586.6892700195312,
+          "height": 352.7378845214844,
+          "opacity": 1,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer3": {
+          "cx": 293.3446544408798,
+          "cy": 176.36900806427002,
+          "width": 586.6892700195312,
+          "height": 352.7378845214844,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer7": {
+          "cx": 293.3446544408798,
+          "cy": 176.36900806427002,
+          "width": 586.6892700195312,
+          "height": 352.7378845214844,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer4": {
+          "cx": 293.3446544408798,
+          "cy": 176.36900806427002,
+          "width": 586.6892700195312,
+          "height": 352.7378845214844,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "g46646": {
+          "cx": 293.3446544408798,
+          "cy": 176.36900806427002,
+          "width": 586.6892700195312,
+          "height": 352.7378845214844,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer1": {
+          "cx": 293.3446544408798,
+          "cy": 176.36900806427002,
+          "width": 586.6892700195312,
+          "height": 352.7378845214844,
+          "opacity": 1,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer6": {
+          "cx": 293.3446544408798,
+          "cy": 176.36900806427002,
+          "width": 586.6892700195312,
+          "height": 352.7378845214844,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "__sozi_auto__": {
+          "cx": 293.3446544408798,
+          "cy": 176.36900806427002,
+          "width": 586.6892700195312,
+          "height": 352.7378845214844,
+          "opacity": 1,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        }
+      },
+      "cameraOffsets": {
+        "layer2": {
+          "deltaX": -25.503459572792053,
+          "deltaY": 46.02476978302002,
+          "widthFactor": 3.471733088154345,
+          "heightFactor": 0.7332749211907206,
+          "deltaAngle": -90
+        },
+        "layer5": {
+          "deltaX": 126.96298635005951,
+          "deltaY": -52.80573558807373,
+          "widthFactor": 2.7633025004231273,
+          "heightFactor": 1.9511653084828273,
+          "deltaAngle": 0
+        },
+        "layer3": {
+          "deltaX": -72.64271128177643,
+          "deltaY": -128.17368602752686,
+          "widthFactor": 4.191328352625075,
+          "heightFactor": 3.659467206834585,
+          "deltaAngle": 0
+        },
+        "layer7": {
+          "deltaX": -26.476665139198303,
+          "deltaY": -57.127543449401855,
+          "widthFactor": 7.028939948950095,
+          "heightFactor": 2.7155185274548117,
+          "deltaAngle": 0
+        },
+        "layer4": {
+          "deltaX": -139.99750864505768,
+          "deltaY": 56.41120624542236,
+          "widthFactor": 4.8027974423149,
+          "heightFactor": 1.2992847395363791,
+          "deltaAngle": -90
+        },
+        "g46646": {
+          "deltaX": 4.075092673301697,
+          "deltaY": -71.00554943084717,
+          "widthFactor": 4.699024661325691,
+          "heightFactor": 4.2248645130111,
+          "deltaAngle": -90
+        },
+        "layer1": {
+          "deltaX": 234.17643010616302,
+          "deltaY": 148.45448970794678,
+          "widthFactor": 4.957808773594568,
+          "heightFactor": 6.318194111424495,
+          "deltaAngle": 0
+        }
+      }
+    },
+    {
+      "frameId": "frame1203",
+      "title": "DCSC/PSL : p1",
+      "titleLevel": 0,
+      "notes": "",
+      "timeoutMs": 0,
+      "timeoutEnable": false,
+      "transitionDurationMs": 1000,
+      "showInFrameList": true,
+      "showFrameNumber": true,
+      "layerProperties": {
+        "layer2": {
+          "link": false,
+          "referenceElementId": "path21080",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer5": {
+          "link": false,
+          "referenceElementId": "rect52821-4-2",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer3": {
+          "link": false,
+          "referenceElementId": "path5620-4",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer7": {
+          "link": false,
+          "referenceElementId": "path5608-3-9",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer4": {
+          "link": false,
+          "referenceElementId": "image158349",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "g46646": {
+          "link": false,
+          "referenceElementId": "path3583-3",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer1": {
+          "link": false,
+          "referenceElementId": "path4942",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer6": {
+          "link": false,
+          "referenceElementId": "",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "__sozi_auto__": {
+          "link": false,
+          "referenceElementId": "path21080",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        }
+      },
+      "cameraStates": {
+        "layer2": {
+          "cx": 314.75844476124803,
+          "cy": 228.75141780820613,
+          "width": 236.29963244309835,
+          "height": 132.9431988870186,
+          "opacity": 1,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1.0686632678093293,
+          "clipHeightFactor": 1
+        },
+        "layer5": {
+          "cx": 314.75844476124803,
+          "cy": 228.75141780820613,
+          "width": 236.29963244309835,
+          "height": 132.9431988870186,
+          "opacity": 1,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1.0686632678093293,
+          "clipHeightFactor": 1
+        },
+        "layer3": {
+          "cx": 314.75844476124803,
+          "cy": 228.75141780820613,
+          "width": 236.29963244309835,
+          "height": 132.9431988870186,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1.0686632678093293,
+          "clipHeightFactor": 1
+        },
+        "layer7": {
+          "cx": 314.75844476124803,
+          "cy": 228.75141780820613,
+          "width": 236.29963244309835,
+          "height": 132.9431988870186,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1.0686632678093293,
+          "clipHeightFactor": 1
+        },
+        "layer4": {
+          "cx": 314.75844476124803,
+          "cy": 228.75141780820613,
+          "width": 236.29963244309835,
+          "height": 132.9431988870186,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1.0686632678093293,
+          "clipHeightFactor": 1
+        },
+        "g46646": {
+          "cx": 314.75844476124803,
+          "cy": 228.75141780820613,
+          "width": 236.29963244309835,
+          "height": 132.9431988870186,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1.0686632678093293,
+          "clipHeightFactor": 1
+        },
+        "layer1": {
+          "cx": 314.75844476124803,
+          "cy": 228.75141780820613,
+          "width": 236.29963244309835,
+          "height": 132.9431988870186,
+          "opacity": 1,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1.0686632678093293,
+          "clipHeightFactor": 1
+        },
+        "layer6": {
+          "cx": 314.75844476124803,
+          "cy": 228.75141780820613,
+          "width": 236.29963244309835,
+          "height": 132.9431988870186,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1.0686632678093293,
+          "clipHeightFactor": 1
+        },
+        "__sozi_auto__": {
+          "cx": 314.75844476124803,
+          "cy": 228.75141780820613,
+          "width": 236.29963244309835,
+          "height": 132.9431988870186,
+          "opacity": 1,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1.0686632678093293,
+          "clipHeightFactor": 1
+        }
+      },
+      "cameraOffsets": {
+        "layer2": {
+          "deltaX": -4.089669252423846,
+          "deltaY": -0.0663922503876222,
+          "widthFactor": 1.856397134377065,
+          "heightFactor": 1.5618347059207374,
+          "deltaAngle": -90
+        },
+        "layer5": {
+          "deltaX": 148.37677667042772,
+          "deltaY": -0.4233258441376222,
+          "widthFactor": 1.1129696732945908,
+          "heightFactor": 0.7353736841138323,
+          "deltaAngle": 0
+        },
+        "layer3": {
+          "deltaX": -4.816567445783221,
+          "deltaY": 33.96726863828425,
+          "widthFactor": 3.029252538789767,
+          "heightFactor": 2.7194533112032055,
+          "deltaAngle": 0
+        },
+        "layer7": {
+          "deltaX": -5.062874818830096,
+          "deltaY": -4.745133705465747,
+          "widthFactor": 2.83103170839689,
+          "heightFactor": 1.0234503735444973,
+          "deltaAngle": 0
+        },
+        "layer4": {
+          "deltaX": -21.512764955548846,
+          "deltaY": 71.970869712503,
+          "widthFactor": 3.1844688889331696,
+          "heightFactor": 2.867426414783616,
+          "deltaAngle": 0
+        },
+        "g46646": {
+          "deltaX": 25.488882993669904,
+          "deltaY": -18.62313968691106,
+          "widthFactor": 1.892616512784272,
+          "heightFactor": 1.5923070015172471,
+          "deltaAngle": -90
+        },
+        "layer1": {
+          "deltaX": 255.59022042653123,
+          "deltaY": 200.83689945188289,
+          "widthFactor": 1.9968464582359988,
+          "heightFactor": 2.3812609113460184,
+          "deltaAngle": 0
+        },
+        "__sozi_auto__": {
+          "deltaX": -4.089669252423846,
+          "deltaY": -0.0663922503876222,
+          "widthFactor": 1.856397134377065,
+          "heightFactor": 1.5618347059207374,
+          "deltaAngle": -90
+        }
+      }
+    },
+    {
+      "frameId": "frame1523",
+      "title": "DCSC/PSL : p1",
+      "titleLevel": 0,
+      "notes": "",
+      "timeoutMs": 0,
+      "timeoutEnable": false,
+      "transitionDurationMs": 1000,
+      "showInFrameList": true,
+      "showFrameNumber": true,
+      "layerProperties": {
+        "layer2": {
+          "link": false,
+          "referenceElementId": "path21072",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer5": {
+          "link": false,
+          "referenceElementId": "rect52821-4-2",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer3": {
+          "link": false,
+          "referenceElementId": "path5616-5",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer7": {
+          "link": false,
+          "referenceElementId": "path5608-3-9",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer4": {
+          "link": false,
+          "referenceElementId": "image158349",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "g46646": {
+          "link": false,
+          "referenceElementId": "path3583-3",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer1": {
+          "link": false,
+          "referenceElementId": "path4942",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer6": {
+          "link": false,
+          "referenceElementId": "",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "__sozi_auto__": {
+          "link": false,
+          "referenceElementId": "path21072",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        }
+      },
+      "cameraStates": {
+        "layer2": {
+          "cx": 220.67253100886234,
+          "cy": 235.8522414876315,
+          "width": 236.29963244309835,
+          "height": 132.9431988870186,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1.0686632678093293,
+          "clipHeightFactor": 1
+        },
+        "layer5": {
+          "cx": 242.56673735375713,
+          "cy": 235.06326107880648,
+          "width": 236.29963244309835,
+          "height": 132.9431988870186,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1.0686632678093293,
+          "clipHeightFactor": 1
+        },
+        "layer3": {
+          "cx": 242.56673735375713,
+          "cy": 235.06326107880648,
+          "width": 236.29963244309835,
+          "height": 132.9431988870186,
+          "opacity": 1,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1.0686632678093293,
+          "clipHeightFactor": 1
+        },
+        "layer7": {
+          "cx": 242.56673735375713,
+          "cy": 235.06326107880648,
+          "width": 236.29963244309835,
+          "height": 132.9431988870186,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1.0686632678093293,
+          "clipHeightFactor": 1
+        },
+        "layer4": {
+          "cx": 242.56673735375713,
+          "cy": 235.06326107880648,
+          "width": 236.29963244309835,
+          "height": 132.9431988870186,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1.0686632678093293,
+          "clipHeightFactor": 1
+        },
+        "g46646": {
+          "cx": 242.56673735375713,
+          "cy": 235.06326107880648,
+          "width": 236.29963244309835,
+          "height": 132.9431988870186,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1.0686632678093293,
+          "clipHeightFactor": 1
+        },
+        "layer1": {
+          "cx": 242.56673735375713,
+          "cy": 235.06326107880648,
+          "width": 236.29963244309835,
+          "height": 132.9431988870186,
+          "opacity": 1,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1.0686632678093293,
+          "clipHeightFactor": 1
+        },
+        "layer6": {
+          "cx": 242.56673735375713,
+          "cy": 235.06326107880648,
+          "width": 236.29963244309835,
+          "height": 132.9431988870186,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1.0686632678093293,
+          "clipHeightFactor": 1
+        },
+        "__sozi_auto__": {
+          "cx": 242.56673735375713,
+          "cy": 235.06326107880648,
+          "width": 236.29963244309835,
+          "height": 132.9431988870186,
+          "opacity": 1,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1.0686632678093293,
+          "clipHeightFactor": 1
+        }
+      },
+      "cameraOffsets": {
+        "layer2": {
+          "deltaX": 3.7730406524170235,
+          "deltaY": 7.034431429037738,
+          "widthFactor": 1.856397134377065,
+          "heightFactor": 1.6259787263190273,
+          "deltaAngle": -90
+        },
+        "layer5": {
+          "deltaX": 76.18506926293682,
+          "deltaY": 5.888517426462727,
+          "widthFactor": 1.1129696732945908,
+          "heightFactor": 0.7353736841138323,
+          "deltaAngle": 0
+        },
+        "layer3": {
+          "deltaX": 25.35808867211651,
+          "deltaY": 39.63528256318148,
+          "widthFactor": 3.029252538789767,
+          "heightFactor": 2.7194533112032055,
+          "deltaAngle": 0
+        },
+        "layer7": {
+          "deltaX": -77.25458222632099,
+          "deltaY": 1.5667095651346017,
+          "widthFactor": 2.83103170839689,
+          "heightFactor": 1.0234503735444973,
+          "deltaAngle": 0
+        },
+        "layer4": {
+          "deltaX": -93.70447236303974,
+          "deltaY": 78.28271298310335,
+          "widthFactor": 3.1844688889331696,
+          "heightFactor": 2.867426414783616,
+          "deltaAngle": 0
+        },
+        "g46646": {
+          "deltaX": -46.70282441382099,
+          "deltaY": -12.31129641631071,
+          "widthFactor": 1.892616512784272,
+          "heightFactor": 1.5923070015172471,
+          "deltaAngle": -90
+        },
+        "layer1": {
+          "deltaX": 183.39851301904034,
+          "deltaY": 207.14874272248323,
+          "widthFactor": 1.9968464582359988,
+          "heightFactor": 2.3812609113460184,
+          "deltaAngle": 0
+        },
+        "__sozi_auto__": {
+          "deltaX": 25.66724699731182,
+          "deltaY": 6.245451020212727,
+          "widthFactor": 1.856397134377065,
+          "heightFactor": 1.6259787263190273,
+          "deltaAngle": -90
+        }
+      }
+    },
+    {
+      "frameId": "frame1575",
+      "title": "DCSC/PSL : p1",
+      "titleLevel": 0,
+      "notes": "",
+      "timeoutMs": 0,
+      "timeoutEnable": false,
+      "transitionDurationMs": 1000,
+      "showInFrameList": true,
+      "showFrameNumber": true,
+      "layerProperties": {
+        "layer2": {
+          "link": false,
+          "referenceElementId": "path21072",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer5": {
+          "link": false,
+          "referenceElementId": "rect52821-4-2",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer3": {
+          "link": false,
+          "referenceElementId": "image47699",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer7": {
+          "link": false,
+          "referenceElementId": "path5608-3-9",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer4": {
+          "link": false,
+          "referenceElementId": "image158349",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "g46646": {
+          "link": false,
+          "referenceElementId": "path45230",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer1": {
+          "link": false,
+          "referenceElementId": "path4942",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer6": {
+          "link": false,
+          "referenceElementId": "",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "__sozi_auto__": {
+          "link": false,
+          "referenceElementId": "image47699",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        }
+      },
+      "cameraStates": {
+        "layer2": {
+          "cx": 169.67789160074918,
+          "cy": 243.13735901856805,
+          "width": 16.952778837000544,
+          "height": 9.537706958379271,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1.0686632678093293,
+          "clipHeightFactor": 1
+        },
+        "layer5": {
+          "cx": 191.57209794564397,
+          "cy": 242.34837860974304,
+          "width": 16.952778837000544,
+          "height": 9.537706958379271,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1.0686632678093293,
+          "clipHeightFactor": 1
+        },
+        "layer3": {
+          "cx": 191.57209794564397,
+          "cy": 242.34837860974304,
+          "width": 16.952778837000544,
+          "height": 9.537706958379271,
+          "opacity": 1,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1.0686632678093293,
+          "clipHeightFactor": 1
+        },
+        "layer7": {
+          "cx": 191.57209794564397,
+          "cy": 242.34837860974304,
+          "width": 16.952778837000544,
+          "height": 9.537706958379271,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1.0686632678093293,
+          "clipHeightFactor": 1
+        },
+        "layer4": {
+          "cx": 191.57209794564397,
+          "cy": 242.34837860974304,
+          "width": 16.952778837000544,
+          "height": 9.537706958379271,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1.0686632678093293,
+          "clipHeightFactor": 1
+        },
+        "g46646": {
+          "cx": 191.57209794564397,
+          "cy": 242.34837860974304,
+          "width": 16.952778837000544,
+          "height": 9.537706958379271,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1.0686632678093293,
+          "clipHeightFactor": 1
+        },
+        "layer1": {
+          "cx": 191.57209794564397,
+          "cy": 242.34837860974304,
+          "width": 16.952778837000544,
+          "height": 9.537706958379271,
+          "opacity": 1,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1.0686632678093293,
+          "clipHeightFactor": 1
+        },
+        "layer6": {
+          "cx": 191.57209794564397,
+          "cy": 242.34837860974304,
+          "width": 16.952778837000544,
+          "height": 9.537706958379271,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1.0686632678093293,
+          "clipHeightFactor": 1
+        },
+        "__sozi_auto__": {
+          "cx": 191.57209794564397,
+          "cy": 242.34837860974304,
+          "width": 16.952778837000544,
+          "height": 9.537706958379271,
+          "opacity": 1,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1.0686632678093293,
+          "clipHeightFactor": 1
+        }
+      },
+      "cameraOffsets": {
+        "layer2": {
+          "deltaX": -47.221598755696135,
+          "deltaY": 14.319548959974298,
+          "widthFactor": 0.13318298351697308,
+          "heightFactor": 0.11665213972599811,
+          "deltaAngle": -90
+        },
+        "layer5": {
+          "deltaX": 25.190429854823662,
+          "deltaY": 13.173634957399287,
+          "widthFactor": 0.07984747385586984,
+          "heightFactor": 0.0527577097790624,
+          "deltaAngle": 0
+        },
+        "layer3": {
+          "deltaX": 4.2932130579486625,
+          "deltaY": 1.3983816615008493,
+          "widthFactor": 3.0470082558436973,
+          "heightFactor": 1.714260070483015,
+          "deltaAngle": 0
+        },
+        "layer7": {
+          "deltaX": -128.24922163443415,
+          "deltaY": 8.851827096071162,
+          "widthFactor": 0.20310592080394096,
+          "heightFactor": 0.07342511562104721,
+          "deltaAngle": 0
+        },
+        "layer4": {
+          "deltaX": -144.6991117711529,
+          "deltaY": 85.56783051403991,
+          "widthFactor": 0.22846246618852767,
+          "heightFactor": 0.20571697610619713,
+          "deltaAngle": 0
+        },
+        "g46646": {
+          "deltaX": 9.140945601893975,
+          "deltaY": 1.3623556605242868,
+          "widthFactor": 0.21732682273169254,
+          "heightFactor": 0.7623734901643558,
+          "deltaAngle": 0
+        },
+        "layer1": {
+          "deltaX": 132.40387361092718,
+          "deltaY": 214.4338602534198,
+          "widthFactor": 0.14325920031244405,
+          "heightFactor": 0.17083813955133587,
+          "deltaAngle": 0
+        },
+        "__sozi_auto__": {
+          "deltaX": 4.2932130579486625,
+          "deltaY": 1.3983816615008493,
+          "widthFactor": 3.0470082558436973,
+          "heightFactor": 1.714260070483015,
+          "deltaAngle": 0
+        }
+      }
+    },
+    {
+      "frameId": "frame8982",
+      "title": "DCSC/PSL : p1",
+      "titleLevel": 0,
+      "notes": "",
+      "timeoutMs": 0,
+      "timeoutEnable": false,
+      "transitionDurationMs": 1000,
+      "showInFrameList": true,
+      "showFrameNumber": true,
+      "layerProperties": {
+        "layer2": {
+          "link": false,
+          "referenceElementId": "path21088",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer5": {
+          "link": false,
+          "referenceElementId": "rect52821-4",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer3": {
+          "link": false,
+          "referenceElementId": "rect52614",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer7": {
+          "link": false,
+          "referenceElementId": "rect31499",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer4": {
+          "link": false,
+          "referenceElementId": "rect39876",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "g46646": {
+          "link": false,
+          "referenceElementId": "rect45192",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer1": {
+          "link": false,
+          "referenceElementId": "path4942",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer6": {
+          "link": false,
+          "referenceElementId": "",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "__sozi_auto__": {
+          "link": false,
+          "referenceElementId": "path21088",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        }
+      },
+      "cameraStates": {
+        "layer2": {
+          "cx": 323.68928567517526,
+          "cy": 215.82679015630544,
+          "width": 349.12217831841355,
+          "height": 196.41765291035955,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer5": {
+          "cx": 345.5834920200704,
+          "cy": 215.03780974748042,
+          "width": 349.12217831841355,
+          "height": 196.41765291035955,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer3": {
+          "cx": 345.5834920200704,
+          "cy": 215.03780974748042,
+          "width": 349.12217831841355,
+          "height": 196.41765291035955,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer7": {
+          "cx": 384.45823165669935,
+          "cy": 234.50436334872165,
+          "width": 260.5203447685185,
+          "height": 146.56987677293947,
+          "opacity": 1,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer4": {
+          "cx": 345.5834920200704,
+          "cy": 215.03780974748042,
+          "width": 349.12217831841355,
+          "height": 196.41765291035955,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "g46646": {
+          "cx": 345.5834920200704,
+          "cy": 215.03780974748042,
+          "width": 349.12217831841355,
+          "height": 196.41765291035955,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer1": {
+          "cx": 345.5834920200704,
+          "cy": 215.03780974748042,
+          "width": 349.12217831841355,
+          "height": 196.41765291035955,
+          "opacity": 1,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer6": {
+          "cx": 345.5834920200704,
+          "cy": 215.03780974748042,
+          "width": 349.12217831841355,
+          "height": 196.41765291035955,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "__sozi_auto__": {
+          "cx": 345.5834920200704,
+          "cy": 215.03780974748042,
+          "width": 349.12217831841355,
+          "height": 196.41765291035955,
+          "opacity": 1,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        }
+      },
+      "cameraOffsets": {
+        "layer2": {
+          "deltaX": 4.841171661503381,
+          "deltaY": 85.48255187505544,
+          "widthFactor": 2.0659300931755706,
+          "heightFactor": 0.4083149139301986,
+          "deltaAngle": -90
+        },
+        "layer5": {
+          "deltaX": -132.17194010883583,
+          "deltaY": -11.678224188066451,
+          "widthFactor": 1.6024504443582364,
+          "heightFactor": 1.1193009176217978,
+          "deltaAngle": 0
+        },
+        "layer3": {
+          "deltaX": -20.403873702585827,
+          "deltaY": -89.50488434431645,
+          "widthFactor": 2.4941408668808283,
+          "heightFactor": 2.037728271359237,
+          "deltaAngle": 0
+        },
+        "layer7": {
+          "deltaX": -45.894429476113146,
+          "deltaY": 21.303313544034154,
+          "widthFactor": 2.0378374824292016,
+          "heightFactor": 1.6520879592131628,
+          "deltaAngle": 0
+        },
+        "layer4": {
+          "deltaX": -87.75867106586708,
+          "deltaY": 95.08000792863277,
+          "widthFactor": 2.858008814490953,
+          "heightFactor": 0.7234903598409478,
+          "deltaAngle": -90
+        },
+        "g46646": {
+          "deltaX": -20.403873702585827,
+          "deltaY": -89.50488434431645,
+          "widthFactor": 2.4941408668808283,
+          "heightFactor": 2.037728271359237,
+          "deltaAngle": 0
+        },
+        "layer1": {
+          "deltaX": 286.4152676853536,
+          "deltaY": 187.12329139115718,
+          "widthFactor": 2.9502516701317134,
+          "heightFactor": 3.5182068965503124,
+          "deltaAngle": 0
+        },
+        "__sozi_auto__": {
+          "deltaX": 26.735378006398548,
+          "deltaY": 84.69357146623042,
+          "widthFactor": 2.0659300931755706,
+          "heightFactor": 0.4083149139301986,
+          "deltaAngle": -90
+        }
+      }
+    },
+    {
+      "frameId": "frame4733",
+      "title": "DCSC/PSL : p1",
+      "titleLevel": 0,
+      "notes": "",
+      "timeoutMs": 0,
+      "timeoutEnable": false,
+      "transitionDurationMs": 1000,
+      "showInFrameList": true,
+      "showFrameNumber": true,
+      "layerProperties": {
+        "layer2": {
+          "link": false,
+          "referenceElementId": "path21088",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer5": {
+          "link": false,
+          "referenceElementId": "rect52821-4-2",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer3": {
+          "link": false,
+          "referenceElementId": "rect52614",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer7": {
+          "link": false,
+          "referenceElementId": "path5608-3-9",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer4": {
+          "link": false,
+          "referenceElementId": "rect39876",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "g46646": {
+          "link": false,
+          "referenceElementId": "path3583-3",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer1": {
+          "link": false,
+          "referenceElementId": "path4942",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer6": {
+          "link": false,
+          "referenceElementId": "",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "__sozi_auto__": {
+          "link": false,
+          "referenceElementId": "path21088",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        }
+      },
+      "cameraStates": {
+        "layer2": {
+          "cx": 284.9928841869796,
+          "cy": 198.64735628610683,
+          "width": 541.6030860492388,
+          "height": 304.708247076116,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer5": {
+          "cx": 306.8870905318748,
+          "cy": 197.85837587728182,
+          "width": 541.6030860492388,
+          "height": 304.708247076116,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer3": {
+          "cx": 306.8870905318748,
+          "cy": 197.85837587728182,
+          "width": 541.6030860492388,
+          "height": 304.708247076116,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer7": {
+          "cx": 341.17977302029334,
+          "cy": 201.96020569041372,
+          "width": 568.6832403517008,
+          "height": 319.9436594299218,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer4": {
+          "cx": 306.8870905318748,
+          "cy": 197.85837587728182,
+          "width": 541.6030860492388,
+          "height": 304.708247076116,
+          "opacity": 1,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "g46646": {
+          "cx": 306.8870905318748,
+          "cy": 197.85837587728182,
+          "width": 541.6030860492388,
+          "height": 304.708247076116,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer1": {
+          "cx": 306.8870905318748,
+          "cy": 197.85837587728182,
+          "width": 541.6030860492388,
+          "height": 304.708247076116,
+          "opacity": 1,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer6": {
+          "cx": 306.8870905318748,
+          "cy": 197.85837587728182,
+          "width": 541.6030860492388,
+          "height": 304.708247076116,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "__sozi_auto__": {
+          "cx": 306.8870905318748,
+          "cy": 197.85837587728182,
+          "width": 541.6030860492388,
+          "height": 304.708247076116,
+          "opacity": 1,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        }
+      },
+      "cameraOffsets": {
+        "layer2": {
+          "deltaX": -33.855229826692266,
+          "deltaY": 68.30311800485683,
+          "widthFactor": 3.204935645782393,
+          "heightFactor": 0.6334304469847574,
+          "deltaAngle": -90
+        },
+        "layer5": {
+          "deltaX": 140.50542244105446,
+          "deltaY": -31.316367775061934,
+          "widthFactor": 2.550946878348262,
+          "heightFactor": 1.685489954417753,
+          "deltaAngle": 0
+        },
+        "layer3": {
+          "deltaX": -59.100275190781474,
+          "deltaY": -106.68431821451506,
+          "widthFactor": 3.869231101417351,
+          "heightFactor": 3.1611853638567156,
+          "deltaAngle": 0
+        },
+        "layer7": {
+          "deltaX": 21.358453440215214,
+          "deltaY": -31.53634582325816,
+          "widthFactor": 6.813215360617363,
+          "heightFactor": 2.46305535370054,
+          "deltaAngle": 0
+        },
+        "layer4": {
+          "deltaX": -126.45507255406272,
+          "deltaY": 77.90057405843416,
+          "widthFactor": 4.433709715435131,
+          "heightFactor": 1.122371009209714,
+          "deltaAngle": -90
+        },
+        "g46646": {
+          "deltaX": 17.61752876429665,
+          "deltaY": -49.51618161783537,
+          "widthFactor": 4.337911715874313,
+          "heightFactor": 3.649596815040409,
+          "deltaAngle": -90
+        },
+        "layer1": {
+          "deltaX": 247.71886619715798,
+          "deltaY": 169.94385752095857,
+          "widthFactor": 4.576808660113076,
+          "heightFactor": 5.457893628268717,
+          "deltaAngle": 0
+        },
+        "__sozi_auto__": {
+          "deltaX": -11.961023481797099,
+          "deltaY": 67.51413759603182,
+          "widthFactor": 3.204935645782393,
+          "heightFactor": 0.6334304469847574,
+          "deltaAngle": -90
+        }
+      }
+    },
+    {
+      "frameId": "frame9899",
+      "title": "DCSC/PSL : p1",
+      "titleLevel": 0,
+      "notes": "",
+      "timeoutMs": 0,
+      "timeoutEnable": false,
+      "transitionDurationMs": 1000,
+      "showInFrameList": true,
+      "showFrameNumber": true,
+      "layerProperties": {
+        "layer2": {
+          "link": false,
+          "referenceElementId": "path21108",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer5": {
+          "link": false,
+          "referenceElementId": "rect52821-4-2",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer3": {
+          "link": false,
+          "referenceElementId": "path5616-5",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer7": {
+          "link": false,
+          "referenceElementId": "path5620-2-6",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer4": {
+          "link": false,
+          "referenceElementId": "rect39876-2",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "g46646": {
+          "link": false,
+          "referenceElementId": "path3583-3",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer1": {
+          "link": false,
+          "referenceElementId": "path4942",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer6": {
+          "link": false,
+          "referenceElementId": "",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "__sozi_auto__": {
+          "link": false,
+          "referenceElementId": "rect39876-2",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        }
+      },
+      "cameraStates": {
+        "layer2": {
+          "cx": 136.0239592870242,
+          "cy": 104.81700922220351,
+          "width": 236.29963244310113,
+          "height": 132.94319888702017,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer5": {
+          "cx": 157.91816563191938,
+          "cy": 104.0280288133785,
+          "width": 236.29963244310113,
+          "height": 132.94319888702017,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer3": {
+          "cx": 157.91816563191938,
+          "cy": 104.0280288133785,
+          "width": 236.29963244310113,
+          "height": 132.94319888702017,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer7": {
+          "cx": 184.76240187534015,
+          "cy": 103.43834127331529,
+          "width": 248.11461406525615,
+          "height": 139.59035883137116,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer4": {
+          "cx": 157.91816563191938,
+          "cy": 104.0280288133785,
+          "width": 236.29963244310113,
+          "height": 132.94319888702017,
+          "opacity": 1,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "g46646": {
+          "cx": 157.91816563191938,
+          "cy": 104.0280288133785,
+          "width": 236.29963244310113,
+          "height": 132.94319888702017,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer1": {
+          "cx": 157.91816563191938,
+          "cy": 104.0280288133785,
+          "width": 236.29963244310113,
+          "height": 132.94319888702017,
+          "opacity": 1,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer6": {
+          "cx": 157.91816563191938,
+          "cy": 104.0280288133785,
+          "width": 236.29963244310113,
+          "height": 132.94319888702017,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "__sozi_auto__": {
+          "cx": 157.91816563191938,
+          "cy": 104.0280288133785,
+          "width": 236.29963244310113,
+          "height": 132.94319888702017,
+          "opacity": 1,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        }
+      },
+      "cameraOffsets": {
+        "layer2": {
+          "deltaX": -44.75811468758516,
+          "deltaY": -37.00670598775743,
+          "widthFactor": 236.29963244310113,
+          "heightFactor": 2.0660196738152616,
+          "deltaAngle": -90
+        },
+        "layer5": {
+          "deltaX": -8.463502458900933,
+          "deltaY": -125.14671483896525,
+          "widthFactor": 1.112969673294604,
+          "heightFactor": 0.735373684113841,
+          "deltaAngle": 0
+        },
+        "layer3": {
+          "deltaX": -59.290483049721246,
+          "deltaY": -91.3999497022465,
+          "widthFactor": 3.029252538789803,
+          "heightFactor": 2.7194533112032375,
+          "deltaAngle": 0
+        },
+        "layer7": {
+          "deltaX": -135.05562180630048,
+          "deltaY": -91.19407449816909,
+          "widthFactor": 3.1707727676940576,
+          "heightFactor": 2.8464998816439775,
+          "deltaAngle": 0
+        },
+        "layer4": {
+          "deltaX": 1.3858475166850042,
+          "deltaY": -7.324533137305096,
+          "widthFactor": 2.358311260731808,
+          "heightFactor": 0.5891572671409161,
+          "deltaAngle": -90
+        },
+        "g46646": {
+          "deltaX": -131.35139613565875,
+          "deltaY": -143.34652868173868,
+          "widthFactor": 1.8926165127842944,
+          "heightFactor": 1.592307001517266,
+          "deltaAngle": -90
+        },
+        "layer1": {
+          "deltaX": 98.74994129720258,
+          "deltaY": 76.11351045705526,
+          "widthFactor": 1.9968464582360224,
+          "heightFactor": 2.3812609113460463,
+          "deltaAngle": 0
+        },
+        "__sozi_auto__": {
+          "deltaX": 1.3858475166850042,
+          "deltaY": -7.324533137305096,
+          "widthFactor": 2.358311260731808,
+          "heightFactor": 0.5891572671409161,
+          "deltaAngle": -90
+        }
+      }
+    },
+    {
+      "frameId": "frame6388",
+      "title": "DCSC/PSL : p1",
+      "titleLevel": 0,
+      "notes": "",
+      "timeoutMs": 0,
+      "timeoutEnable": false,
+      "transitionDurationMs": 1000,
+      "showInFrameList": true,
+      "showFrameNumber": true,
+      "layerProperties": {
+        "layer2": {
+          "link": false,
+          "referenceElementId": "path21064",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer5": {
+          "link": false,
+          "referenceElementId": "rect52821-4",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer3": {
+          "link": false,
+          "referenceElementId": "path5620-4",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer7": {
+          "link": false,
+          "referenceElementId": "rect31499",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer4": {
+          "link": false,
+          "referenceElementId": "rect39876",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "g46646": {
+          "link": false,
+          "referenceElementId": "path8447-1",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer1": {
+          "link": false,
+          "referenceElementId": "path4942",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer6": {
+          "link": false,
+          "referenceElementId": "",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "__sozi_auto__": {
+          "link": false,
+          "referenceElementId": "rect39876",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        }
+      },
+      "cameraStates": {
+        "layer2": {
+          "cx": 410.11735207685723,
+          "cy": 115.0263170898484,
+          "width": 287.2236801072923,
+          "height": 161.59328914216613,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer5": {
+          "cx": 432.0115584217524,
+          "cy": 114.2373366810234,
+          "width": 287.2236801072923,
+          "height": 161.59328914216613,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer3": {
+          "cx": 432.0115584217524,
+          "cy": 114.2373366810234,
+          "width": 287.2236801072923,
+          "height": 161.59328914216613,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer7": {
+          "cx": 472.5604643046648,
+          "cy": 114.1581145343427,
+          "width": 301.58486411265704,
+          "height": 169.6729535992745,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer4": {
+          "cx": 432.0115584217524,
+          "cy": 114.2373366810234,
+          "width": 287.2236801072923,
+          "height": 161.59328914216613,
+          "opacity": 1,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "g46646": {
+          "cx": 432.0115584217524,
+          "cy": 114.2373366810234,
+          "width": 287.2236801072923,
+          "height": 161.59328914216613,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer1": {
+          "cx": 432.0115584217524,
+          "cy": 114.2373366810234,
+          "width": 287.2236801072923,
+          "height": 161.59328914216613,
+          "opacity": 1,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer6": {
+          "cx": 432.0115584217524,
+          "cy": 114.2373366810234,
+          "width": 287.2236801072923,
+          "height": 161.59328914216613,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "__sozi_auto__": {
+          "cx": 432.0115584217524,
+          "cy": 114.2373366810234,
+          "width": 287.2236801072923,
+          "height": 161.59328914216613,
+          "opacity": 1,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        }
+      },
+      "cameraOffsets": {
+        "layer2": {
+          "deltaX": 91.26923806318536,
+          "deltaY": 26.77348658447731,
+          "widthFactor": 3.2664594436675762,
+          "heightFactor": 1.2900733717163766,
+          "deltaAngle": -90
+        },
+        "layer5": {
+          "deltaX": -45.74387370715385,
+          "deltaY": -112.47869725452348,
+          "widthFactor": 1.3183399463048755,
+          "heightFactor": 0.9208516349642799,
+          "deltaAngle": 0
+        },
+        "layer3": {
+          "deltaX": 112.43654621472115,
+          "deltaY": -80.54681248889848,
+          "widthFactor": 3.6820753937273745,
+          "heightFactor": 3.3055124963507314,
+          "deltaAngle": 0
+        },
+        "layer7": {
+          "deltaX": 42.20780317185228,
+          "deltaY": -99.0429352703448,
+          "widthFactor": 2.3590516155971106,
+          "heightFactor": 1.9124983237841429,
+          "deltaAngle": 0
+        },
+        "layer4": {
+          "deltaX": -1.3306046641851026,
+          "deltaY": -5.720465137824263,
+          "widthFactor": 2.3512909246587257,
+          "heightFactor": 0.5952173095292185,
+          "deltaAngle": -90
+        },
+        "g46646": {
+          "deltaX": 117.4649275623774,
+          "deltaY": -74.96165318714067,
+          "widthFactor": 149.99175842876224,
+          "heightFactor": 95.89319863482369,
+          "deltaAngle": -90
+        },
+        "layer1": {
+          "deltaX": 372.8433340870356,
+          "deltaY": 86.32281832470015,
+          "widthFactor": 2.42717935027625,
+          "heightFactor": 2.8944375206218163,
+          "deltaAngle": 0
+        },
+        "__sozi_auto__": {
+          "deltaX": -1.3306046641851026,
+          "deltaY": -5.720465137824263,
+          "widthFactor": 2.3512909246587257,
+          "heightFactor": 0.5952173095292185,
+          "deltaAngle": -90
+        }
+      }
+    },
+    {
+      "frameId": "frame6443",
+      "title": "DCSC/PSL : p1",
+      "titleLevel": 0,
+      "notes": "",
+      "timeoutMs": 0,
+      "timeoutEnable": false,
+      "transitionDurationMs": 1000,
+      "showInFrameList": true,
+      "showFrameNumber": true,
+      "layerProperties": {
+        "layer2": {
+          "link": false,
+          "referenceElementId": "path21076",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer5": {
+          "link": false,
+          "referenceElementId": "rect52821-4",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer3": {
+          "link": false,
+          "referenceElementId": "rect52614",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer7": {
+          "link": false,
+          "referenceElementId": "path5616-5-8-5",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer4": {
+          "link": false,
+          "referenceElementId": "rect39876-2-2",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "g46646": {
+          "link": false,
+          "referenceElementId": "rect45192",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer1": {
+          "link": false,
+          "referenceElementId": "path4942",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer6": {
+          "link": false,
+          "referenceElementId": "",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "__sozi_auto__": {
+          "link": false,
+          "referenceElementId": "rect39876-2-2",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        }
+      },
+      "cameraStates": {
+        "layer2": {
+          "cx": 467.47042254221503,
+          "cy": 255.47348084471398,
+          "width": 214.3307323746951,
+          "height": 120.5834003510388,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer5": {
+          "cx": 489.3646288871102,
+          "cy": 254.684500435889,
+          "width": 214.3307323746951,
+          "height": 120.5834003510388,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer3": {
+          "cx": 489.3646288871102,
+          "cy": 254.684500435889,
+          "width": 214.3307323746951,
+          "height": 120.5834003510388,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer7": {
+          "cx": 532.7811882932905,
+          "cy": 261.627636476952,
+          "width": 225.0472689934299,
+          "height": 126.61257036859078,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer4": {
+          "cx": 489.3646288871102,
+          "cy": 254.684500435889,
+          "width": 214.3307323746951,
+          "height": 120.5834003510388,
+          "opacity": 1,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "g46646": {
+          "cx": 489.3646288871102,
+          "cy": 254.684500435889,
+          "width": 214.3307323746951,
+          "height": 120.5834003510388,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer1": {
+          "cx": 489.3646288871102,
+          "cy": 254.684500435889,
+          "width": 214.3307323746951,
+          "height": 120.5834003510388,
+          "opacity": 1,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer6": {
+          "cx": 489.3646288871102,
+          "cy": 254.684500435889,
+          "width": 214.3307323746951,
+          "height": 120.5834003510388,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "__sozi_auto__": {
+          "cx": 489.3646288871102,
+          "cy": 254.684500435889,
+          "width": 214.3307323746951,
+          "height": 120.5834003510388,
+          "opacity": 1,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        }
+      },
+      "cameraOffsets": {
+        "layer2": {
+          "deltaX": 46.67366961252753,
+          "deltaY": 26.616654062487413,
+          "widthFactor": 1.6543731967439768,
+          "heightFactor": 1.47481063611705,
+          "deltaAngle": -90
+        },
+        "layer5": {
+          "deltaX": 11.60919675820395,
+          "deltaY": 27.968466500342117,
+          "widthFactor": 0.9837655659338036,
+          "heightFactor": 0.6871536680283575,
+          "deltaAngle": 0
+        },
+        "layer3": {
+          "deltaX": 123.37726316445395,
+          "deltaY": -49.85819365590788,
+          "widthFactor": 1.531186134375784,
+          "heightFactor": 1.2509883929021401,
+          "deltaAngle": 0
+        },
+        "layer7": {
+          "deltaX": 102.25012139875923,
+          "deltaY": -9.391162351173023,
+          "widthFactor": 1.668316408221083,
+          "heightFactor": 5.26769020353311,
+          "deltaAngle": 0
+        },
+        "layer4": {
+          "deltaX": -3.192347431249175,
+          "deltaY": -4.614754935204758,
+          "widthFactor": 2.425790971038522,
+          "heightFactor": 0.7843796629235738,
+          "deltaAngle": -90
+        },
+        "g46646": {
+          "deltaX": 123.37726316445395,
+          "deltaY": -49.85819365590788,
+          "widthFactor": 1.531186134375784,
+          "heightFactor": 1.2509883929021401,
+          "deltaAngle": 0
+        },
+        "layer1": {
+          "deltaX": 430.1964045523934,
+          "deltaY": 226.76998207956575,
+          "widthFactor": 1.811198601574625,
+          "heightFactor": 2.1598738424907467,
+          "deltaAngle": 0
+        },
+        "__sozi_auto__": {
+          "deltaX": -3.192347431249175,
+          "deltaY": -4.614754935204758,
+          "widthFactor": 2.425790971038522,
+          "heightFactor": 0.7843796629235738,
+          "deltaAngle": -90
+        }
+      }
+    },
+    {
+      "frameId": "frame8195",
+      "title": "DCSC/PSL : p1",
+      "titleLevel": 0,
+      "notes": "",
+      "timeoutMs": 0,
+      "timeoutEnable": false,
+      "transitionDurationMs": 1000,
+      "showInFrameList": true,
+      "showFrameNumber": true,
+      "layerProperties": {
+        "layer2": {
+          "link": false,
+          "referenceElementId": "path21088",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer5": {
+          "link": false,
+          "referenceElementId": "rect52821-4-2",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer3": {
+          "link": false,
+          "referenceElementId": "rect52614",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer7": {
+          "link": false,
+          "referenceElementId": "path5608-3-9",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer4": {
+          "link": false,
+          "referenceElementId": "rect39876",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "g46646": {
+          "link": false,
+          "referenceElementId": "path3583-3",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer1": {
+          "link": false,
+          "referenceElementId": "path4942",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "layer6": {
+          "link": false,
+          "referenceElementId": "",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        },
+        "__sozi_auto__": {
+          "link": false,
+          "referenceElementId": "path21088",
+          "outlineElementId": "",
+          "transitionTimingFunction": "linear",
+          "transitionRelativeZoom": 0,
+          "transitionPathId": ""
+        }
+      },
+      "cameraStates": {
+        "layer2": {
+          "cx": 273.1253354150204,
+          "cy": 173.84359729959314,
+          "width": 626.9732724877525,
+          "height": 352.7378845214902,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer5": {
+          "cx": 295.01954175991546,
+          "cy": 173.0546168907682,
+          "width": 626.9732724877525,
+          "height": 352.7378845214902,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer3": {
+          "cx": 295.01954175991546,
+          "cy": 173.0546168907682,
+          "width": 626.9732724877525,
+          "height": 352.7378845214902,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer7": {
+          "cx": 328.7188468097359,
+          "cy": 175.91625875457532,
+          "width": 658.3219361121402,
+          "height": 370.3747787475647,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer4": {
+          "cx": 295.01954175991546,
+          "cy": 173.0546168907682,
+          "width": 626.9732724877525,
+          "height": 352.7378845214902,
+          "opacity": 1,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "g46646": {
+          "cx": 295.01954175991546,
+          "cy": 173.0546168907682,
+          "width": 626.9732724877525,
+          "height": 352.7378845214902,
+          "opacity": 1,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer1": {
+          "cx": 295.01954175991546,
+          "cy": 173.0546168907682,
+          "width": 626.9732724877525,
+          "height": 352.7378845214902,
+          "opacity": 1,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "layer6": {
+          "cx": 295.01954175991546,
+          "cy": 173.0546168907682,
+          "width": 626.9732724877525,
+          "height": 352.7378845214902,
+          "opacity": 0,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        },
+        "__sozi_auto__": {
+          "cx": 295.01954175991546,
+          "cy": 173.0546168907682,
+          "width": 626.9732724877525,
+          "height": 352.7378845214902,
+          "opacity": 1,
+          "angle": 0,
+          "clipped": false,
+          "clipXOffset": 0,
+          "clipYOffset": 0,
+          "clipWidthFactor": 1,
+          "clipHeightFactor": 1
+        }
+      },
+      "cameraOffsets": {
+        "layer2": {
+          "deltaX": -45.72277859865147,
+          "deltaY": 43.49935901834314,
+          "widthFactor": 3.7101136269488575,
+          "heightFactor": 0.7332749211907327,
+          "deltaAngle": -90
+        },
+        "layer5": {
+          "deltaX": 128.63787366909514,
+          "deltaY": -56.12012676157556,
+          "widthFactor": 2.9530398800479185,
+          "heightFactor": 1.9511653084828593,
+          "deltaAngle": 0
+        },
+        "layer3": {
+          "deltaX": -70.9678239627408,
+          "deltaY": -131.4880772010287,
+          "widthFactor": 4.479118653778279,
+          "heightFactor": 3.6594672068346448,
+          "deltaAngle": 0
+        },
+        "layer7": {
+          "deltaX": 8.897527229657783,
+          "deltaY": -57.58029275909655,
+          "widthFactor": 7.887148431834706,
+          "heightFactor": 2.8512944538275993,
+          "deltaAngle": 0
+        },
+        "layer4": {
+          "deltaX": -138.32262132602204,
+          "deltaY": 53.09681507192053,
+          "widthFactor": 5.132573209330614,
+          "heightFactor": 1.2992847395364004,
+          "deltaAngle": -90
+        },
+        "g46646": {
+          "deltaX": 5.74997999233733,
+          "deltaY": -74.319940604349,
+          "widthFactor": 5.021675050089022,
+          "heightFactor": 4.224864513011171,
+          "deltaAngle": -90
+        },
+        "layer1": {
+          "deltaX": 235.85131742519866,
+          "deltaY": 145.14009853444495,
+          "widthFactor": 5.298228125163421,
+          "heightFactor": 6.3181941114245985,
+          "deltaAngle": 0
+        },
+        "__sozi_auto__": {
+          "deltaX": -23.82857225375642,
+          "deltaY": 42.71037860951819,
+          "widthFactor": 3.7101136269488575,
+          "heightFactor": 0.7332749211907327,
+          "deltaAngle": -90
+        }
+      }
+    }
+  ],
+  "elementsToHide": [],
+  "customFiles": [],
+  "selectedFrames": [
+    "frame8195"
+  ],
+  "selectedLayers": [
+    "g46646"
+  ],
+  "editableLayers": [
+    "layer2",
+    "layer5",
+    "layer3",
+    "layer7",
+    "layer4",
+    "g46646",
+    "layer1",
+    "layer6"
+  ]
+}
